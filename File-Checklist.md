@@ -1,18 +1,18 @@
 - [ ] iAnim.cpp
 - [ ] iAnimSKB.cpp
-- [ ] iCamera.cpp
-- [ ] iCollide.cpp
-- [ ] iCollideFast.cpp
+- [x] iCamera.cpp
+- [x] iCollide.cpp
+- [x] iCollideFast.cpp
 - [ ] iCutscene.cpp
 - [ ] iDraw.cpp
-- [ ] iEnv.cpp
-- [ ] iFile.cpp
+- [x] iEnv.cpp
+- [x] iFile.cpp
 - [ ] iFMV.cpp
 - [ ] iFX.cpp
-- [ ] iLight.cpp
-- [ ] iMath.cpp
-- [ ] iMath3.cpp
-- [ ] iMemMgr.cpp
+- [x] iLight.cpp
+- [x] iMath.cpp
+- [x] iMath3.cpp
+- [x] iMemMgr.cpp
 - [ ] iMix.c
 - [ ] iModel.cpp
 - [ ] iMorph.cpp
@@ -22,63 +22,63 @@
 - [ ] iScrFX.cpp
 - [ ] iSnd.cpp
 - [ ] iSystem.cpp
-- [ ] iTime.cpp
+- [x] iTime.cpp
 - [ ] iTRC.cpp
 - [ ] ngcrad3d.c
-- [ ] xAnim.cpp
-- [ ] xBase.cpp
-- [ ] xBehaveGoalSimple.cpp
-- [ ] xBehaveMgr.cpp
-- [ ] xBehaviour.cpp
-- [ ] xbinio.cpp
-- [ ] xBound.cpp
-- [ ] xCamera.cpp
+- [x] xAnim.cpp
+- [x] xBase.cpp
+- [x] xBehaveGoalSimple.cpp
+- [x] xBehaveMgr.cpp
+- [x] xBehaviour.cpp
+- [x] xbinio.cpp
+- [x] xBound.cpp
+- [x] xCamera.cpp
 - [ ] xClimate.cpp
-- [ ] xClumpColl.cpp
+- [x] xClumpColl.cpp
 - [ ] xCM.cpp
-- [ ] xCollide.cpp
-- [ ] xCollideFast.cpp
-- [ ] xColor.cpp
-- [ ] xCounter.cpp
+- [x] xCollide.cpp
+- [x] xCollideFast.cpp
+- [x] xColor.cpp
+- [x] xCounter.cpp
 - [ ] xCurveAsset.cpp
 - [ ] xCutscene.cpp
 - [ ] xDebug.cpp
 - [ ] xDecal.cpp
-- [ ] xEnt.cpp
-- [ ] xEntBoulder.cpp
-- [ ] xEntDrive.cpp
-- [ ] xEntMotion.cpp
-- [ ] xEnv.cpp
-- [ ] xEvent.cpp
-- [ ] xFactory.cpp
+- [x] xEnt.cpp
+- [x] xEntBoulder.cpp
+- [x] xEntDrive.cpp
+- [x] xEntMotion.cpp
+- [x] xEnv.cpp
+- [x] xEvent.cpp
+- [x] xFactory.cpp
 - [ ] xFFX.cpp
-- [ ] xFog.cpp
-- [ ] xFont.cpp
+- [x] xFog.cpp
+- [x] xFont.cpp
 - [ ] xFX.cpp
-- [ ] xGrid.cpp
-- [ ] xGroup.cpp
-- [ ] xhipio.cpp
+- [x] xGrid.cpp
+- [x] xGroup.cpp
+- [x] xhipio.cpp
 - [ ] xHud.cpp
 - [ ] xHudFontMeter.cpp
 - [ ] xHudMeter.cpp
 - [ ] xHudModel.cpp
 - [ ] xHudText.cpp
 - [ ] xHudUnitMeter.cpp
-- [ ] xIni.cpp
+- [x] xIni.cpp
 - [ ] xJaw.cpp
-- [ ] xJSP.cpp
+- [x] xJSP.cpp
 - [ ] xLaserBolt.cpp
-- [ ] xLightKit.cpp
-- [ ] xMath.cpp
-- [ ] xMath2.cpp
-- [ ] xMath3.cpp
-- [ ] xMemMgr.cpp
-- [ ] xModel.cpp
-- [ ] xModelBucket.cpp
+- [x] xLightKit.cpp
+- [x] xMath.cpp
+- [x] xMath2.cpp
+- [x] xMath3.cpp
+- [x] xMemMgr.cpp
+- [x] xModel.cpp
+- [x] xModelBucket.cpp
 - [ ] xMorph.cpp
-- [ ] xMovePoint.cpp
-- [ ] xNPCBasic.cpp
-- [ ] xordarray.cpp
+- [x] xMovePoint.cpp
+- [x] xNPCBasic.cpp
+- [x] xordarray.cpp
 - [ ] xPad.cpp
 - [ ] xPar.cpp
 - [ ] xParCmd.cpp
@@ -88,37 +88,37 @@
 - [ ] xParMgr.cpp
 - [ ] xParSys.cpp
 - [ ] xPartition.cpp
-- [ ] xpkrsvc.cpp
+- [x] xpkrsvc.cpp
 - [ ] xPtankPool.cpp
-- [ ] xQuickCull.cpp
+- [x] xQuickCull.cpp
 - [ ] xRenderState.cpp
-- [ ] xRMemData.cpp
+- [x] xRMemData.cpp
 - [ ] xsavegame.cpp
-- [ ] xScene.cpp
+- [x] xScene.cpp
 - [ ] xScrFx.cpp
-- [ ] xserializer.cpp
+- [x] xserializer.cpp
 - [ ] xSFX.cpp
 - [ ] xShadow.cpp
 - [ ] xShadowSimple.cpp
-- [ ] xSkyDome.cpp
+- [x] xSkyDome.cpp
 - [ ] xSnd.cpp
-- [ ] xSpline.cpp
-- [ ] xstransvc.cpp
-- [ ] xString.cpp
-- [ ] xSurface.cpp
-- [ ] xTimer.cpp
+- [x] xSpline.cpp
+- [x] xstransvc.cpp
+- [x] xString.cpp
+- [x] xSurface.cpp
+- [x] xTimer.cpp
 - [ ] xTRC.cpp
 - [ ] xUpdateCull.cpp
-- [ ] xutil.cpp
-- [ ] xVec3.cpp
+- [x] xutil.cpp
+- [x] xVec3.cpp
 - [ ] xVolume.cpp
 - [ ] zActionLine.cpp
 - [ ] zAnimList.cpp
 - [ ] zAssetTypes.cpp
 - [ ] zBusStop.cpp
-- [ ] zCamera.cpp
+- [x] zCamera.cpp
 - [ ] zCameraFly.cpp
-- [ ] zCameraTweak.cpp
+- [x] zCameraTweak.cpp
 - [ ] zCamMarker.cpp
 - [ ] zCollGeom.cpp
 - [ ] zCombo.cpp
@@ -127,20 +127,20 @@
 - [ ] zDiscoFloor.cpp
 - [ ] zDispatcher.cpp
 - [ ] zEGenerator.cpp
-- [ ] zEnt.cpp
-- [ ] zEntButton.cpp
+- [x] zEnt.cpp
+- [x] zEntButton.cpp
 - [ ] zEntCruiseBubble.cpp
-- [ ] zEntDestructObj.cpp
+- [x] zEntDestructObj.cpp
 - [ ] zEntHangable.cpp
 - [ ] zEntPickup.cpp
 - [ ] zEntPlayer.cpp
 - [ ] zEntPlayerBungeeState.cpp
 - [ ] zEntPlayerOOBState.cpp
-- [ ] zEntSimpleObj.cpp
+- [x] zEntSimpleObj.cpp
 - [ ] zEntTeleportBox.cpp
-- [ ] zEntTrigger.cpp
-- [ ] zEnv.cpp
-- [ ] zEvent.cpp
+- [x] zEntTrigger.cpp
+- [x] zEnv.cpp
+- [x] zEvent.cpp
 - [ ] zFeet.cpp
 - [ ] zFMV.cpp
 - [ ] zFX.cpp
@@ -148,7 +148,7 @@
 - [ ] zGameExtras.cpp
 - [ ] zGameState.cpp
 - [ ] zGoo.cpp
-- [ ] zGrid.cpp
+- [x] zGrid.cpp
 - [ ] zGust.cpp
 - [ ] zHud.cpp
 - [ ] zLasso.cpp
@@ -158,7 +158,7 @@
 - [ ] zLOD.cpp
 - [ ] zMain.cpp
 - [ ] zMenu.cpp
-- [ ] zMovePoint.cpp
+- [x] zMovePoint.cpp
 - [ ] zMusic.cpp
 - [ ] zNPCFXCinematic.cpp
 - [ ] zNPCGlyph.cpp
@@ -205,14 +205,14 @@
 - [ ] zPendulum.cpp
 - [ ] zPickupTable.cpp
 - [ ] zPlatform.cpp
-- [ ] zPortal.cpp
+- [x] zPortal.cpp
 - [ ] zRenderState.cpp
 - [ ] zRumble.cpp
 - [ ] zSaveLoad.cpp
 - [ ] zScene.cpp
 - [ ] zScript.cpp
 - [ ] zShrapnel.cpp
-- [ ] zSurface.cpp
+- [x] zSurface.cpp
 - [ ] zTalkBox.cpp
 - [ ] zTaskBox.cpp
 - [ ] zTaxi.cpp
