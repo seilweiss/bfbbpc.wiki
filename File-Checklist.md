@@ -204,7 +204,7 @@
 - [ ] zParPTank.cpp
 - [ ] zPendulum.cpp
 - [ ] zPickupTable.cpp
-- [ ] zPlatform.cpp
+- [x] zPlatform.cpp
 - [x] zPortal.cpp
 - [ ] zRenderState.cpp
 - [ ] zRumble.cpp
