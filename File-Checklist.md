@@ -91,7 +91,7 @@
 - [x] xpkrsvc.cpp
 - [ ] xPtankPool.cpp
 - [x] xQuickCull.cpp
-- [ ] xRenderState.cpp
+- [x] xRenderState.cpp
 - [x] xRMemData.cpp
 - [ ] xsavegame.cpp
 - [x] xScene.cpp
@@ -206,7 +206,7 @@
 - [ ] zPickupTable.cpp
 - [x] zPlatform.cpp
 - [x] zPortal.cpp
-- [ ] zRenderState.cpp
+- [x] zRenderState.cpp
 - [ ] zRumble.cpp
 - [ ] zSaveLoad.cpp
 - [ ] zScene.cpp
